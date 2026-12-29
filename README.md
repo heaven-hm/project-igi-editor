@@ -1,6 +1,8 @@
 # Project IGI Editor
 
 **Project IGI Editor** is a professional 3D world and object manipulation toolkit for `Project I.G.I 1`. It provides a modern interface for level research, object placement, and terrain modification.
+> **Download on Nexus Mods:** [Project IGI Editor](https://www.nexusmods.com/projectigi/mods/29)
+
 
 Professional 3D **modding** suite featuring click-to-select map selection, train and spline tools, a streamlined workspace menu, automated asset extraction, native MEF model loading, integrated QVM decompilation, and a full headless CLI toolchain. It includes a dedicated IGI1 position and orientation properties editor with sliders and pushbuttons. All asset conversion (DAT, MTP, QSC, QVM, RES, Graph, TEX, FNT, MEF, Terrain) is delegated to the bundled **`igi1conv.exe`** (v1.7.0, located at `editor/tools/igi1conv/`) through a single shared spawner (`source/utils_igi1conv.{h,cpp}`); only the runtime loaders that need data the CLI cannot supply every frame (mef_native, fnt_parser, qsc_lexer/parser, terrain_files) stay in-process. Supports editing and compiling for all 14 original IGI1 game levels with native asset parity.
 
